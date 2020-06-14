@@ -28,7 +28,7 @@ Now if you want to display the crit chance on a weapon, you cannot just use item
 for that you can use this:
 ```ThrowingUtils.DisplayedCritChance(item);``` this will return an int that displays the crit chance properly
 
-For the being being Universal Throwing accounts for vanilla throwing and will add it to its own, but not vice-versa, and this functionality will be removed when 1.4 launches
+For the time being Universal Throwing accounts for vanilla throwing and will add it to its own, but not vice-versa, and this functionality will be removed when 1.4 launches
 
 And that's it! Hopefully this helps a good deal because I don't want throwing items going the way of ranged in 1.4 mods, thank you for reading this!
 
